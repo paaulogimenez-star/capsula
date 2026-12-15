@@ -1,5 +1,5 @@
-NOME: TESTE
-MENSAGEM: Teste
+NOME: Larilinda
+MENSAGEM: Bom dia gata, que hoje seja um otimo dia e que Deus esta com você.
 AUDIO: nao
 
 PERGUNTA1: Que dia é hoje ?
